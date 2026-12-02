@@ -1,20 +1,20 @@
 # Auto Insurance Claim Prediction & Risk Modeling
 
-## 📌 Project Overview
+## Project Overview
 This project focuses on predicting the likelihood of auto insurance claims using policyholder demographics, vehicle specifications, and historical policy data. Built from an actuarial and data science perspective, the workflow emphasizes rigorous data validation, target leakage prevention, class imbalance handling, and multi-model benchmarking to support underwriting and risk pricing decisions.
 
-## 🎯 Business Objectives
+## Business Objectives
 * **Risk Identification:** Accurately classify high-risk policies prone to filing claims to optimize underwriting criteria.
 * **Leakage Prevention:** Audit feature definitions to prevent post-event target leakage, ensuring the model remains valid for real-world deployment prior to claim occurrence.
 * **Model Benchmarking:** Compare traditional actuarial statistical models (GLMs) against modern machine learning classifiers to evaluate trade-offs between interpretability and predictive power.
 
-## 🛠️ Tech Stack
+## Tech Stack
 * **Language:** Python / R *(keep whichever primary language you used for this repo)*
 * **Data Manipulation & Analysis:** `pandas`, `numpy` (or `dplyr`, `tidyverse`)
 * **Machine Learning & Modeling:** `scikit-learn`, `statsmodels` (GLM, Random Forest, Gradient Boosting, SVM)
 * **Visualization:** `matplotlib`, `seaborn` (or `ggplot2`)
 
-## 🔄 End-to-End Methodology
+## End-to-End Methodology
 
 ### 1. Exploratory Data Analysis (EDA) & Data Hygiene
 * Inspected feature distributions, missing values, and categorical cardinality across policyholder and vehicle attributes.
@@ -35,7 +35,7 @@ This project focuses on predicting the likelihood of auto insurance claims using
 ### 4. Evaluation & Model Selection
 * Evaluated models using **ROC-AUC**, **Precision-Recall AUC**, **F1-Score**, and **Recall (Sensitivity)** to prioritize catching actual claims while controlling false-positive underwriting rejections.
 
-## 📊 Key Results & Insights
+## Key Results & Insights
 | Model | ROC-AUC | Recall (Claim Class) | Precision | F1-Score | Key Takeaway |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | **Generalized Linear Model (GLM)** | `[0.XX]` | `[0.XX]` | `[0.XX]` | `[0.XX]` | Strong interpretable baseline; clear risk factor coefficients |
@@ -45,15 +45,14 @@ This project focuses on predicting the likelihood of auto insurance claims using
 
 *(Note: Replace `[0.XX]` placeholders with your exact test-set metrics.)*
 
-### 💡 Actuarial & Business Takeaways
+### Actuarial & Business Takeaways
 * **Top Risk Drivers:** `[e.g., Policy tenure, vehicle age, prior claim history, and region]` emerged as the strongest predictors of claim frequency.
 * **Leakage Impact:** Removing leaky variables caused an expected drop in raw validation scores, resulting in a realistic, production-ready risk model.
 * **Deployment Trade-off:** While **Gradient Boosting** achieved superior predictive lift, **GLM** remains valuable for regulatory pricing transparency and explaining rate adjustments to stakeholders.
 
-## 📂 Repository Structure
+## Repository Structure
 ```text
-├── data/                   # Dataset link or sample schema (raw data excluded if restricted)
-├── notebooks/              # Step-by-step EDA, leakage audit, and modeling notebooks
-├── src/                    # Reusable preprocessing and evaluation scripts (optional)
-├── outputs/                # Confusion matrices, ROC curves, and feature importance plots
-└── README.md               # Project documentation
+├── auto_insurance_dataset.csv/   # Dataset
+├── Team12_Analysis/              # Step-by-step EDA, leakage audit, and modeling notebooks
+├── Team 12.docx/                 # Project report
+└── README.md                     # Project documentation
