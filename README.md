@@ -33,17 +33,7 @@ This project focuses on predicting the likelihood of auto insurance claims using
   4. **Support Vector Machine (SVM):** Margin-based classifier evaluated for complex decision boundaries.
 
 ### 4. Evaluation & Model Selection
-* Evaluated models using **ROC-AUC**, **Precision-Recall AUC**, **F1-Score**, and **Recall (Sensitivity)** to prioritize catching actual claims while controlling false-positive underwriting rejections.
-
-## Key Results & Insights
-| Model | ROC-AUC | Recall (Claim Class) | Precision | F1-Score | Key Takeaway |
-| :--- | :---: | :---: | :---: | :---: | :--- |
-| **Generalized Linear Model (GLM)** | `[0.XX]` | `[0.XX]` | `[0.XX]` | `[0.XX]` | Strong interpretable baseline; clear risk factor coefficients |
-| **Random Forest** | `[0.XX]` | `[0.XX]` | `[0.XX]` | `[0.XX]` | Captures non-linear interactions; robust against outliers |
-| **Gradient Boosting** | `[0.XX]` | `[0.XX]` | `[0.XX]` | `[0.XX]` | Top overall discriminatory power (`[Best AUC/F1]`) |
-| **Support Vector Machine (SVM)** | `[0.XX]` | `[0.XX]` | `[0.XX]` | `[0.XX]` | Competitive margin separation after feature scaling |
-
-*(Note: Replace `[0.XX]` placeholders with your exact test-set metrics.)*
+* Evaluated models using **ROC-AUC**, **Precision**, **Recall**, **F1-Score**, and **Accuracy** to prioritize catching actual claims while controlling false-positive underwriting rejections.
 
 ### Actuarial & Business Takeaways
 * **Top Risk Drivers:** `[e.g., Policy tenure, vehicle age, prior claim history, and region]` emerged as the strongest predictors of claim frequency.
